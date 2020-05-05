@@ -1,4 +1,4 @@
-## for create new angular project
+## for create new angular project for test its work
 ng new newProject
 
 ## for create an empty project
