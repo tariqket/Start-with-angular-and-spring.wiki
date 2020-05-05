@@ -1,8 +1,6 @@
 ## generate
 ng new NewProject --create-application false
 ng new mini --minimal
-## add folder src in NewProject and open it
-mkdir "src" && cd "$_" 
 
 ## change files
 ### in src
