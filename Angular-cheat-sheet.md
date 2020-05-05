@@ -2,4 +2,4 @@
 $ ng generate component seyHelloWorld
 
 ### new Class
-$ ng generate class seyHelloWorld
+$ ng generate class seyHelloWorld/seyHelloWorld
