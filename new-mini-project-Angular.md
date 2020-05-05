@@ -15,9 +15,14 @@ ng new mini --minimal
 ng serve
 localhost:4200
 
-### kill is error
+# kill process if "port alredy use" error
+## by pid
 ps aux|grep "ng-serve"
 kill -9 <pid>
+
+## by port
+sudo lsof -t -i tcp:4200 | xargs kill -9
+
 
 
 
