@@ -4,9 +4,11 @@ ng new mini --minimal
 
 ## change files
 ### in src
-[] index.html
-[] styles.css
-[] 
+* index.html
+* styles.css
+
+### in src/app
+
 
 
 ## start
